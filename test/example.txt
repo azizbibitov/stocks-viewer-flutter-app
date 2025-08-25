@@ -1,0 +1,70 @@
+so i need to get stocks from this public free api:
+"@https://mustdev.ru/api/stocks.json "
+
+and  response from api is this data:
+"[
+  {
+    "symbol": "AAPL",
+    "name": "Apple Inc.",
+    "price": 131.93,
+    "change": 0.12,
+    "changePercent": 0.13,
+    "logo": "https://mustdev.ru/images/AAPL"
+  },
+  {
+    "symbol": "GOOGL",
+    "name": "Alphabet Class A",
+    "price": 1825.00,
+    "change": 0.12,
+    "changePercent": 0.13,
+    "logo": "https://mustdev.ru/images/GOOGL"
+  },
+  {
+    "symbol": "AMZN",
+    "name": "Amazon.com",
+    "price": 3204.00,
+    "change": -0.12,
+    "changePercent": -0.13,
+    "logo": "https://mustdev.ru/images/AMZN"
+  },
+  {
+    "symbol": "BAC",
+    "name": "Bank of America Corp",
+    "price": 3204.00,
+    "change": 0.12,
+    "changePercent": 0.13,
+    "logo": "https://mustdev.ru/images/BAC"
+  },
+  {
+    "symbol": "MSFT",
+    "name": "Microsoft Corporation",
+    "price": 3204.00,
+    "change": 0.12,
+    "changePercent": 0.13,
+    "logo": "https://mustdev.ru/images/MSFT"
+  },
+  {
+    "symbol": "TSLA",
+    "name": "Tesla Motors",
+    "price": 3204.00,
+    "change": 0.12,
+    "changePercent": 0.13,
+    "logo": "https://mustdev.ru/images/TSLA"
+  },
+  {
+    "symbol": "MA",
+    "name": "Mastercard",
+    "price": 3204.00,
+    "change": 0.12,
+    "changePercent": 0.13,
+    "logo": "https://mustdev.ru/images/MA"
+  },
+  {
+    "symbol": "YNDX",
+    "name": "Yandex, LLC",
+    "price": 131.6,
+    "change": 0.9,
+    "changePercent": 0.3,
+    "logo": "https://mustdev.ru/images/YNDX"
+  }
+]"
